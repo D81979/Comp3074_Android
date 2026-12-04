@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Web Service Contacts",
+    "slug": "web-service-contacts",
+    "version": "1.0.0",
+    "platforms": [
+      "android"
+    ]
+  }
+}
